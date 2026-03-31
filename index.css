@@ -1,0 +1,99 @@
+@import url('./styles/navigation.css');
+@import url('./styles/header.css');
+@import url('./styles/concerts.css');
+@import url('./styles/team.css');
+@import url('./styles/history.css');
+@import url('./styles/footer.css');
+@import url('./styles/contacts.css');
+@import url('./styles/modal.css');
+@import url('./styles/error-message.css');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0e0f12;
+  color: #fff;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  padding: 12px 24px;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+}
+
+@media (min-width: 320px) {
+  .top-bar, 
+  .header__content, 
+  .concerts, 
+  .team, 
+  .contacts__wrapper, 
+  .footer,
+  .history__wrapper {
+    margin-inline: 20px;
+  }
+}
+
+@media (min-width: 768px) {
+  .top-bar, 
+  .header__content, 
+  .concerts, 
+  .team, 
+  .contacts__wrapper, 
+  .footer,
+  .history__wrapper {
+    margin-inline: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .top-bar, 
+  .header__content, 
+  .concerts, 
+  .team, 
+  .contacts__wrapper, 
+  .footer,
+  .history__wrapper {
+    margin-inline: 60px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .top-bar, 
+  .header__content, 
+  .concerts, 
+  .team, 
+  .contacts__wrapper, 
+  .footer,
+  .history__wrapper {
+    margin-inline: 120px;
+  }
+}

@@ -1,0 +1,44 @@
+.team__title {
+  text-align: center;
+}
+
+.team__content {
+  justify-content: space-around;
+  padding-block: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin: 0 auto;
+}
+
+@media (min-width: 1200px) {
+  .team__content {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+  }
+}
+
+.team__card {
+  border: 1px solid #2a2f3a;
+  border-radius: 12px;
+  background-color: #151821;
+  width: min-content;
+  transition: transform .4s;
+  
+  &:hover {
+    transform: scale(1.1);
+    transition: transform .4s;
+  }
+}
+
+.team__image {
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+.team__card p {
+  padding-left: 12px;
+  padding-block: 15px;
+}

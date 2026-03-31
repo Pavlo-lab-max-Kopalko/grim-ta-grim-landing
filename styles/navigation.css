@@ -1,0 +1,32 @@
+.top-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+
+.top-bar__list {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  .top-bar__list {
+    gap: 24px;
+  }
+}
+
+.top-bar__item {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar__link {
+  color: #fff;
+  font-size: 12px;
+}

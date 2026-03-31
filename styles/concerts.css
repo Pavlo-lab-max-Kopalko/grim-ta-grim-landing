@@ -1,0 +1,107 @@
+.concerts {
+  padding-top: 60px;
+}
+
+thead {
+  background-color: #1b1e29;
+}
+
+.concerts__table {
+  width: 100%;
+  min-width: 900px;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border-radius: 20px;
+  border-spacing: 0 2px;
+  table-layout: fixed;
+}
+
+.concerts__table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  background: #151821;
+  border-radius: 12px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.table-wrapper {
+  width: 100%;
+  margin-bottom: 60px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+
+.concerts__table th,
+.concerts__table td {
+  padding: 15px 25px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #2c2c2c;
+}
+
+.concerts__header-main th,
+.concerts__table thead tr.concerts__header-columns {
+  height: 70px;
+  box-sizing: border-box;
+}
+
+.concerts__header-main h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.concerts__table thead tr:not(.concerts__header-main) th {
+  color: #828282;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+
+.concerts__table th:nth-child(1), 
+.concerts__table td:nth-child(1) { 
+  width: 35%; 
+  min-width: 220px; 
+}
+
+.concerts__table th:nth-child(2), 
+.concerts__table td:nth-child(2) { 
+  width: 15%; 
+  min-width: 100px; 
+}
+
+.concerts__table th:nth-child(3), 
+.concerts__table td:nth-child(3) { 
+  width: 25%; 
+  min-width: 180px; 
+}
+
+.concerts__table tbody tr:hover { background: #242836; }
+.concerts__table tbody tr:last-child td { border-bottom: none; }
+
+.btn-buy {
+  background: #e91e63;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: 13px;
+  transition: .4s;
+}
+
+.btn-buy:hover { 
+  background-color: #c2185b; 
+  transition: .4s;
+}
+
+.btn-buy:active { 
+  transform: scale(0.96); 
+}

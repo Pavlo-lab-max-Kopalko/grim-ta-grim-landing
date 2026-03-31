@@ -1,0 +1,52 @@
+.header {
+  background-image: url('./../images/concertImage.webp');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.header__accent {
+  color: #4dd2ff;
+}
+
+.header__content {
+  padding-block: 110px;
+}
+
+.header__title {
+  font-size: 42px;
+  font-weight: 40;
+}
+
+@media (min-width: 768px) {
+  .header__title {
+    font-size: 72px;
+    font-weight: 700;
+  }
+}
+
+.header__describe--1 {
+  margin-block: 22px;
+  font-size: 20px;
+}
+
+.header__describe--2, .header__describe--3 {
+  font-size: 13px;
+}
+
+.header__describe--1, .header__describe--2, .header__describe--3 {
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  word-spacing: 1px;
+}
+
+.header__order {
+  background-color: yellow;
+  color: black;
+  font-weight: 600;
+  margin-top: 24px;
+  width: fit-content;
+  padding: 12px 24px;
+  border-radius: 8px;
+  display: block;
+}

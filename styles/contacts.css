@@ -1,0 +1,130 @@
+.contacts {
+  background: linear-gradient(to bottom right, #261118, #14232b);
+}
+
+.contacts__title, .contacts__action {
+  text-align: center;
+}
+
+.contacts__title {
+  padding-top: 55px;
+  padding-bottom: 20px;
+}
+
+@media (min-width: 320px) {
+  .contacts__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    gap: 20px;
+    padding-top: 20px;
+  }
+}
+
+@media (min-width: 768px) {
+  .contacts__content {
+    gap: 40px;
+    padding-top: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contacts__content {
+    flex-direction: row;
+  }
+}
+
+.contacts__fields-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .contacts__fields-wrapper {
+    flex-direction: row;
+  }
+}
+
+.contacts__form {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+}
+
+@media (min-width: 1024px) {
+  .contacts__form {
+    width: 50%;
+  }
+}
+
+.contacts__name-label, .contacts__email-label, .contacts__message-label {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.contacts__name, .contacts__email {
+  background-color: #151821;
+  border: 1px solid #252934;
+  border-radius: 8px;
+  height: 42px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 8px;
+  color: #fff;
+}
+
+.contacts__message {
+  color: #fff;
+  margin-top: 8px;
+  background-color: #151821;
+  border: 1px solid #252934;
+  width: 100%;
+  border-radius: 8px;
+  height: 84px;
+  padding-left: 15px;
+  padding-top: 5px;
+  box-sizing: border-box;
+}
+
+.contacts__sumbit {
+  width: fit-content;
+  background-color: #f82c56;
+  border-radius: 8px;
+  color: #fff;
+  margin-top: 24px;
+}
+
+.contacts__iframe-wrapper {
+  border: 1px solid #2a2f3a;
+  border-radius: 10px;
+  padding: 20px;
+  width: auto;
+  margin-bottom: 20px;
+  height: fit-content;
+  background-color: #151821;
+}
+
+@media (min-width: 768px) {
+  .contacts__iframe-wrapper {
+    margin-bottom: 30px;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .contacts__iframe-wrapper {
+    margin-bottom: 60px;
+    width: 50%;
+  }
+}
+
+.contacts__iframe {
+  padding-top: 20px;
+  width: 100%;
+  height: 320px;
+  border: 0;
+}
